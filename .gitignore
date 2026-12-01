@@ -1,0 +1,6 @@
+my_first_bot_token.json
+*.db
+*.sqlite
+__pycache__/
+*.pyc
+.env
